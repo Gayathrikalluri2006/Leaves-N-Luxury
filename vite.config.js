@@ -36,7 +36,10 @@ function stripDevImportMapPlugin() {
 export default defineConfig({
   plugins: [stripDevImportMapPlugin(), copyStaticAssetsPlugin()],
   server: {
-    allowedHosts: ["sb-2squ4xb0wg7j.vercel.run"],
+    allowedHosts: true,
+  },
+  preview: {
+    allowedHosts: true,
   },
   build: {
     outDir: "dist",
